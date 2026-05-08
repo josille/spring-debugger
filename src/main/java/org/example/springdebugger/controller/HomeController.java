@@ -1,6 +1,7 @@
 package org.example.springdebugger.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
+import org.example.springdebugger.model.Customer;
 import org.example.springdebugger.service.customer.CustomerService;
 import org.example.springdebugger.service.displayname.DisplayNameResolver;
 import org.example.springdebugger.service.customer.TransactionLevel1Service;
@@ -11,6 +12,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 
+import java.util.List;
 import java.util.UUID;
 
 @Controller
@@ -34,6 +36,7 @@ public class HomeController {
     public String home(Model model, HttpServletRequest request) {
         // Hello world message
         String message = "Welcome to my next AI Startup!";
+        // todo: Fix comments for the next functions, those are not correct.
 
         // My name (read from properties)
         String accountName = developerName;
@@ -42,13 +45,19 @@ public class HomeController {
         String displayName = displayNameResolver.resolveDisplayName(developerName);
 
         // Get all customers
+        //todo: 1 add service getAllCustomers
+        //REMOVE THIS LINE BEFORE DEMO: var customers = customerService.getAllCustomers();
         var customers = customerService.getAllCustomers();
 
         // Add attributes to the model
         model.addAttribute("message", message);
         model.addAttribute("name", accountName);
         model.addAttribute("displayName", displayName);
+
+        //todo: 2 add model attribute customers
+        //REMOVE THIS LINE BEFORE DEMO: model.addAttribute("customers", customers);
         model.addAttribute("customers", customers);
+
 
         // Return the view name (index.html)
         return "index";
