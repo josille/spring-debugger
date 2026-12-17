@@ -47,4 +47,3 @@ src/main/java/org/example/springdebugger/
 └── util/                # Miscellaneous utilities
 ```
 Lorem ipsum more content here.
-Lorem ipsum
