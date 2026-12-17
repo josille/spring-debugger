@@ -46,3 +46,4 @@ src/main/java/org/example/springdebugger/
 ├── service/displayname/ # Chain of display name resolvers
 └── util/                # Miscellaneous utilities
 ```
+Lorem ipsum more content here
