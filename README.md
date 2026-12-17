@@ -48,4 +48,4 @@ src/main/java/org/example/springdebugger/
 ```
  # Content Body
 
-Lorem ipsum content
+Lorem ipsum content...
